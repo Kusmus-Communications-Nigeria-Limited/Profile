@@ -25,4 +25,4 @@ We believe artificial intelligence should augment human capabilities rather than
 Explore Kusmus
 
 - Website: https://kusmus.org
-- Contact: support@kusmus.org
+- Contact: addmission@kusmus.org
